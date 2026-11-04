@@ -145,9 +145,9 @@ Hi! I'm **Arusham Tahir**, an ICS graduate exploring the world of cybersecurity,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arusham-tahir&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=7C5CFC&text_color=E6EDF3" alt="GitHub statistics"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=arusham-tahir&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=7C5CFC&text_color=E6EDF3" alt="GitHub statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arusham-tahir&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=E6EDF3" alt="Top languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arusham-tahir&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=E6EDF3" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=arusham-tahir&hide_border=true&background=050816&ring=7C5CFC&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9AA4B2" alt="Contribution streak"/>
 
