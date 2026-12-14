@@ -173,10 +173,13 @@ Hi! I'm **Arusham Tahir**, an ICS graduate exploring the world of cybersecurity,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&text=Thanks%20for%20visiting%20my%20profile!%20%F0%9F%92%9C&fontSize=24&fontColor=ffffff&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?
+type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&text=Thanks%20for%20visiting%20my%20profile!%20%F0%9F%92%9C&fontSize=24&fontColor=ffffff&animation=twinkling" width="100%"/>
 
 </div>
-
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=arusham-tahir&label=Profile+Views&color=red&style=for-the-badge" width="150" alt="Profile Views" />
+</p>
 
 
 
